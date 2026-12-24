@@ -8,9 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0205-isomorphic-strings](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0205-isomorphic-strings) |
 | [0412-fizz-buzz](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0412-fizz-buzz) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0412-fizz-buzz) |
+## Hash Table
+|  |
+| ------- |
+| [0205-isomorphic-strings](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0205-isomorphic-strings) |
 <!---LeetCode Topics End-->
