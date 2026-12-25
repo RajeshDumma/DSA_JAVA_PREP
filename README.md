@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0205-isomorphic-strings](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0205-isomorphic-strings) |
 | [0412-fizz-buzz](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0412-fizz-buzz) |
+| [0696-count-binary-substrings](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0696-count-binary-substrings) |
 ## Simulation
 |  |
 | ------- |
@@ -26,4 +27,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0605-can-place-flowers](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0605-can-place-flowers) |
+## Two Pointers
+|  |
+| ------- |
+| [0696-count-binary-substrings](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0696-count-binary-substrings) |
 <!---LeetCode Topics End-->
