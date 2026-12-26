@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0205-isomorphic-strings) |
+| [0394-decode-string](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0412-fizz-buzz) |
 | [0696-count-binary-substrings](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0696-count-binary-substrings) |
 ## Simulation
@@ -37,4 +38,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0054-spiral-matrix) |
+## Stack
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0394-decode-string) |
+## Recursion
+|  |
+| ------- |
+| [0394-decode-string](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0394-decode-string) |
 <!---LeetCode Topics End-->
