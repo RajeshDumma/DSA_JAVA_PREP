@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0054-spiral-matrix) |
 | [0412-fizz-buzz](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0412-fizz-buzz) |
 ## Hash Table
 |  |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0054-spiral-matrix) |
 | [0605-can-place-flowers](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0605-can-place-flowers) |
 ## Greedy
 |  |
@@ -31,4 +33,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0696-count-binary-substrings](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0696-count-binary-substrings) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
