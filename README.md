@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0022-generate-parentheses) |
 | [0205-isomorphic-strings](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0205-isomorphic-strings) |
 | [0394-decode-string](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0394-decode-string) |
 | [0412-fizz-buzz](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0412-fizz-buzz) |
@@ -52,4 +53,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0022-generate-parentheses](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0022-generate-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0022-generate-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0022-generate-parentheses](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0022-generate-parentheses) |
 <!---LeetCode Topics End-->
