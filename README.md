@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0054-spiral-matrix) |
 | [0605-can-place-flowers](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0605-can-place-flowers) |
 | [0994-rotting-oranges](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0994-rotting-oranges) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0053-maximum-subarray) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -68,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0994-rotting-oranges](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0994-rotting-oranges) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/RajeshDumma/DSA_JAVA_PREP/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
